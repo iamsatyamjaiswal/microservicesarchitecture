@@ -1,0 +1,12 @@
+Case Study 
+-----------------
+1. We have tp design the application based on MicroService Archtecture
+2. Configure Ocelot for microservice Principle.
+3. Comm. b/w Services RabbitMQ / Kafka 
+4. Apply Docker for creating image
+5. Use .NET Core 8.0/ VS Code and VS 2022.
+6. Use EF Core
+7. Docker Version 27.4
+ 
+
+
